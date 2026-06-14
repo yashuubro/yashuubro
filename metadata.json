@@ -1,0 +1,6 @@
+{
+  "name": "YashuuBro",
+  "description": "A modern video social feed and sharing experience with home page, immersive feeds, customized profiles, and uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
